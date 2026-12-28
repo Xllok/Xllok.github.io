@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xllok Arcade｜スマホ・PCで遊べる無料ブラウザゲーム集</title>
+<meta name="description" content="ダウンロード不要ですぐに遊べるXllokの無料ゲーム集。MOCHI CATCH!、MUNYU（むにゅ）、一服の間、麻辣湯小店、鉄打ち、HOOF、もんじゃ道場をスマホやPCで楽しもう。">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://xllok.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Xllok Arcade">
+<meta property="og:title" content="Xllok Arcade｜スマホ・PCで遊べる無料ブラウザゲーム集"><meta property="og:description" content="ダウンロード不要ですぐに遊べるXllokの無料ゲーム集。MOCHI CATCH!、MUNYU（むにゅ）、一服の間、麻辣湯小店、鉄打ち、HOOF、もんじゃ道場をスマホやPCで楽しもう。">
+<meta property="og:url" content="https://xllok.github.io/"><meta property="og:image" content="https://xllok.github.io/catch.jpg"><meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@800;900;1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://xllok.github.io/#site","name":"Xllok Arcade","url":"https://xllok.github.io/","inLanguage":"ja"},{"@type":"CollectionPage","name":"Xllok Arcade｜スマホ・PCで遊べる無料ブラウザゲーム集","url":"https://xllok.github.io/","description":"ダウンロード不要ですぐに遊べるXllokの無料ゲーム集。MOCHI CATCH!、MUNYU（むにゅ）、一服の間、麻辣湯小店、鉄打ち、HOOF、もんじゃ道場をスマホやPCで楽しもう。","isPartOf":{"@id":"https://xllok.github.io/#site"},"mainEntity":{"@type":"ItemList","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VideoGame","name":"MUNYU","url":"https://xllok.github.io/munyu/","genre":["ASMR"],"description":"いちご大福やパンケーキなど、15種類のスクイーズを押したり伸ばしたり。","isAccessibleForFree":true,"gamePlatform":"Web browser"}},{"@type":"ListItem","position":2,"item":{"@type":"VideoGame","name":"一服の間","url":"https://xllok.github.io/matcha-ippuku/","genre":["料理"],"description":"茶杓で抹茶をすくい、茶筅を振って、きめ細かな泡の薄茶を点てよう。","isAccessibleForFree":true,"gamePlatform":"Web browser"}},{"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"麻辣湯小店","url":"https://xllok.github.io/malatang/","genre":["料理"],"description":"16種類の具材で作る自分だけの麻辣湯。60秒の注文チャレンジにも挑戦！","isAccessibleForFree":true,"gamePlatform":"Web browser"}},{"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"鉄打ち","url":"https://xllok.github.io/tetsu-uchi/","genre":["職人技"],"description":"熱した鉄を叩けるのは20回。お題を見ながら、どこまで同じ形にできる？","isAccessibleForFree":true,"gamePlatform":"Web browser"}},{"@type":"ListItem","position":5,"item":{"@type":"VideoGame","name":"HOOF","url":"https://xllok.github.io/hoof/","genre":["職人技","ASMR"],"description":"蹄に詰まった泥を落とし、削って磨く。音も楽しめる全8ステージの装蹄体験。","isAccessibleForFree":true,"gamePlatform":"Web browser"}},{"@type":"ListItem","position":6,"item":{"@type":"VideoGame","name":"もんじゃ道場","url":"https://xllok.github.io/monja-dojo/","genre":["料理"],"description":"具材を刻んで土手を作り、生地を流し込もう。こぼさず焼けるかは腕次第！","isAccessibleForFree":true,"gamePlatform":"Web browser"}},{"@type":"ListItem","position":7,"item":{"@type":"VideoGame","name":"MOCHI CATCH!","url":"https://xllok.github.io/mochi-catch/","genre":["アクション"],"description":"6軸アームを動かして、ぬいぐるみをキャッチ。5回のチャンスで何個取れる？","isAccessibleForFree":true,"gamePlatform":"Web browser"}}]}}]}</script>
+<script src="arcade.js" defer></script></head>
+<body><header><div class="wrap bar">
+<h1><a href="./"><img src="icon.svg" alt="">Xllok<span>Arcade</span></a><span class="sr"> 無料ブラウザゲーム集</span></h1>
+<nav aria-label="ゲームを選ぶ"><button id="saved" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg>お気に入り</button><button id="random"><svg aria-hidden="true" class="i shuffle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q2.5 0 4-3m5-6q1.5-3 4-3h3m-3-3 3 3-3 3"/></svg>おまかせ<span>で遊ぶ</span></button></nav>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-label="おすすめゲーム" aria-roledescription="カルーセル">
+<div aria-live="polite"><div class="slide pick0" >
+<div class="scene"><img src="catch.jpg" alt=""></div><div class="copy">
+<div class="label"><svg aria-hidden="true" class="i star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.2 6.4 7 1-5 5 1 7-6.2-3.3-6.2 3.3 1-7-5-5 7-1Z" fill="currentColor" /></svg> PICK UP</div>
+<h2><span>MOCHI</span> <span>CATCH!</span></h2><p>6軸アームでぬいぐるみをゲット！</p>
+<a class="play" href="https://xllok.github.io/mochi-catch/" aria-label="MOCHI CATCH!を今すぐ遊ぶ"><svg aria-hidden="true" class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z" stroke="none"/></svg>今すぐ遊ぶ</a></div></div><div class="slide pick1" hidden>
+<div class="scene"><img class="sheet s0" src="arcade.jpg" alt=""></div><div class="copy">
+<div class="label"><svg aria-hidden="true" class="i star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.2 6.4 7 1-5 5 1 7-6.2-3.3-6.2 3.3 1-7-5-5 7-1Z" fill="currentColor" /></svg> PICK UP</div>
+<h2>MUNYU</h2><p>押して、伸ばして、むにゅっと癒やされよう。</p>
+<a class="play" href="https://xllok.github.io/munyu/" aria-label="MUNYUを今すぐ遊ぶ"><svg aria-hidden="true" class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z" stroke="none"/></svg>今すぐ遊ぶ</a></div></div><div class="slide pick2" hidden>
+<div class="scene"><img class="sheet s1" src="arcade.jpg" alt=""></div><div class="copy">
+<div class="label"><svg aria-hidden="true" class="i star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.2 6.4 7 1-5 5 1 7-6.2-3.3-6.2 3.3 1-7-5-5 7-1Z" fill="currentColor" /></svg> PICK UP</div>
+<h2>一服の間</h2><p>茶筅を振って、ふんわり泡立つ抹茶を。</p>
+<a class="play" href="https://xllok.github.io/matcha-ippuku/" aria-label="一服の間を今すぐ遊ぶ"><svg aria-hidden="true" class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z" stroke="none"/></svg>今すぐ遊ぶ</a></div></div></div>
+<div class="controls"><button id="prev" aria-label="前のおすすめ"><svg aria-hidden="true" class="i next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+<button class="dot" aria-label="MOCHI CATCH!を表示" aria-pressed="true"></button><button class="dot" aria-label="MUNYUを表示" aria-pressed="false"></button><button class="dot" aria-label="一服の間を表示" aria-pressed="false"></button>
+<button id="next" aria-label="次のおすすめ"><svg aria-hidden="true" class="i next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></div></section>
+<section id="list" aria-labelledby="heading">
+<div class="toolbar"><h2 id="heading"><svg aria-hidden="true" class="i grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g fill="currentColor" stroke="none"><rect x="2" y="2" width="9" height="9" rx="2.6"/><rect x="2" y="13" width="9" height="9" rx="2.6"/><rect x="13" y="2" width="9" height="9" rx="2.6"/><rect x="13" y="13" width="9" height="9" rx="2.6"/></g></svg><span>ゲーム一覧</span><small aria-live="polite">7</small></h2>
+<div class="filters" role="group" aria-label="ジャンル"><button aria-pressed="true">すべて</button><button aria-pressed="false">料理</button><button aria-pressed="false">ASMR</button><button aria-pressed="false">職人技</button><button aria-pressed="false">アクション</button></div></div>
+<div class="cards"><article data-id="munyu" data-genres="ASMR" class="pink">
+<a href="https://xllok.github.io/munyu/"><div class="art"><img class="sheet s0" src="arcade.jpg" alt="ピンクのいちご大福"></div>
+<div class="caption"><h3>MUNYU</h3><span>ASMR</span></div>
+<p>いちご大福やパンケーキなど、15種類のスクイーズを押したり伸ばしたり。</p><span class="sr">むにゅ・スクイーズを遊ぶ</span></a>
+<button class="like" aria-label="MUNYUをお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article>
+<article data-id="matcha-ippuku" data-genres="料理" class="green">
+<a href="https://xllok.github.io/matcha-ippuku/"><div class="art"><img class="sheet s1" src="arcade.jpg" alt="庭を望む茶室の抹茶と茶筅"></div>
+<div class="caption"><h3>一服の間</h3><span>料理</span></div>
+<p>茶杓で抹茶をすくい、茶筅を振って、きめ細かな泡の薄茶を点てよう。</p><span class="sr">抹茶・茶道体験を遊ぶ</span></a>
+<button class="like" aria-label="一服の間をお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article>
+<article data-id="malatang" data-genres="料理" class="orange">
+<a href="https://xllok.github.io/malatang/"><div class="art"><img class="sheet s2" src="arcade.jpg" alt="赤い器に盛り付けた麻辣湯"></div>
+<div class="caption"><h3>麻辣湯小店</h3><span>料理</span></div>
+<p>16種類の具材で作る自分だけの麻辣湯。60秒の注文チャレンジにも挑戦！</p><span class="sr">マーラータン作りを遊ぶ</span></a>
+<button class="like" aria-label="麻辣湯小店をお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article>
+<article data-id="tetsu-uchi" data-genres="職人技" class="violet">
+<a href="https://xllok.github.io/tetsu-uchi/"><div class="art"><img class="sheet s3" src="arcade.jpg" alt="赤く熱した鉄と金槌"></div>
+<div class="caption"><h3>鉄打ち</h3><span>職人技</span></div>
+<p>熱した鉄を叩けるのは20回。お題を見ながら、どこまで同じ形にできる？</p><span class="sr">ドット絵の鍛冶ゲームを遊ぶ</span></a>
+<button class="like" aria-label="鉄打ちをお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article>
+<article data-id="hoof" data-genres="職人技 ASMR" class="gold">
+<a href="https://xllok.github.io/hoof/"><div class="art"><img class="sheet s4" src="arcade.jpg" alt="馬の蹄と蹄鉄"></div>
+<div class="caption"><h3>HOOF</h3><span>職人技</span></div>
+<p>蹄に詰まった泥を落とし、削って磨く。音も楽しめる全8ステージの装蹄体験。</p><span class="sr">馬の蹄のお手入れを遊ぶ</span></a>
+<button class="like" aria-label="HOOFをお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article>
+<article data-id="monja-dojo" data-genres="料理" class="orange">
+<a href="https://xllok.github.io/monja-dojo/"><div class="art"><img class="sheet s5" src="arcade.jpg" alt="鉄板で焼くもんじゃとヘラ"></div>
+<div class="caption"><h3>もんじゃ道場</h3><span>料理</span></div>
+<p>具材を刻んで土手を作り、生地を流し込もう。こぼさず焼けるかは腕次第！</p><span class="sr">もんじゃ焼き作りを遊ぶ</span></a>
+<button class="like" aria-label="もんじゃ道場をお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article>
+<article data-id="mochi-catch" data-genres="アクション" class="blue">
+<a href="https://xllok.github.io/mochi-catch/"><div class="art"><img src="catch.jpg" alt="ピンクのうさぎをつかむクレーン"></div>
+<div class="caption"><h3>MOCHI CATCH!</h3><span>アクション</span></div>
+<p>6軸アームを動かして、ぬいぐるみをキャッチ。5回のチャンスで何個取れる？</p><span class="sr">ぬいぐるみクレーンを遊ぶ</span></a>
+<button class="like" aria-label="MOCHI CATCH!をお気に入りに登録" aria-pressed="false"><svg aria-hidden="true" class="i heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3.4 12.6C-2.1 6.7 6 0 12 6.4 18 0 26.1 6.7 20.6 12.6Z"/></svg></button>
+</article></div>
+<div id="empty" hidden><p></p><button>すべてのゲームを見る</button></div>
+</section></main>
+<footer><div class="wrap"><strong>Xllok Arcade</strong><span>スマホ・PCで遊べる無料ブラウザゲーム集</span></div></footer>
+<div id="status" role="status" class="sr"></div></body></html>
