@@ -44,3 +44,5 @@ nav{gap:8px}nav button{font-size:11px;min-height:35px;gap:4px}#random{padding:0 
 .toolbar{margin:25px 0 16px;gap:12px}.toolbar h2{font-size:21px;gap:8px}small{font-size:13px;line-height:23px}.filters{gap:1.3vw;width:100%}.filters button{padding:8px 0;font-size:clamp(10px,3vw,14px);flex:1}.filters button:last-child{flex:1.37}.cards{gap:22px 12px}.art{border-radius:14px;aspect-ratio:1.36}.like{width:30px;height:30px;top:7px;right:7px}.like .i{width:16px}.caption{margin-top:10px;flex-wrap:wrap;gap:4px}.caption span{font-size:9px;padding:2px 6px}h3{font-size:clamp(15px,4.25vw,19px)}article p{font-size:12px;line-height:1.65}footer{margin-top:36px}footer .wrap{flex-direction:column;gap:4px}}
 @media(max-width:359px){#random .i{display:none}nav{gap:6px}#random{padding:0 7px}.filters button{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+a.play > svg.i {position:static;display:block;width:1.15em;height:1.15em;padding:0;background:none;box-shadow:none;transform:none;font-size:inherit;border-radius:0}
